@@ -1,9 +1,10 @@
-Welcome to the Piccolo wiki!
+#Welcome to the Piccolo wiki!
 
 The project uses Angular 4 and material design for front end and firebase for backend.
 
 
 This project is a basic clone ofInstagram with features like 
+
 ### Signing up new user 
 
 ### Authenticating user
