@@ -1,4 +1,4 @@
-[[Signup|Front end Documentation]]
+[Login](https://github.com/hvijay3/Piccolo/wiki/Front-end-Documentation)
 
 
 
@@ -22,7 +22,7 @@ If there is already an existing account. It will display an error : "Account alr
 
 If sign up is successful, the input data will be stored in firebase backed( NOSQL Database) and the page will be redirected to Login component.
 
-# Log In
+# [[Login|Front end Documentation]]
 
 Input Field: email, password. If log in failure, a red error message will be displayed on the screen. If log in successfully, then user will be navigated to the user's homepage.
 
