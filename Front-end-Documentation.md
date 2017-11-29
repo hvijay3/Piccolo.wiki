@@ -16,6 +16,8 @@ If sign up is successful, the input data will be stored in firebase backed( NOSQ
 
 Input Field: email, password. If log in failure, a red error message will be displayed on the screen. If log in successfully, then user will be navigated to the user's homepage.
 
+![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/Piccologif.gif)
+
 ##  Set Username
 
 If a new user logs in then he has to set his username. This username will be used to search people.
