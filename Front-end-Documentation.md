@@ -26,7 +26,7 @@
 
 
 
-#Signup
+# Signup
 Input Field:  email, password
 
 email: required, min length 70 ,'@gmail.com' required
