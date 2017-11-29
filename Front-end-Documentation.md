@@ -1,5 +1,7 @@
 # [Signup](#Signup)
 
+<a href="https://github.com/hvijay3/Piccolo/wiki/Front-end-Documentation/#Signup">Foo</a>
+
 # [Login](#Login)
 
 # [Set User name](#Set_User)
@@ -26,7 +28,7 @@
 
 
 
-# Signup
+#Signup
 Input Field:  email, password
 
 email: required, min length 70 ,'@gmail.com' required
