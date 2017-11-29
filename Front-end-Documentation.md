@@ -1,4 +1,4 @@
-# [Signup](.#Signup)
+# [Signup](#Signup)
 
 # [Login](#Login)
 
