@@ -1,15 +1,32 @@
-[Login](https://github.com/hvijay3/Piccolo/wiki/Front-end-Documentation)
+# [Signup](.#Signup)
+
+# [Login](#Login)
+
+# [Set User name](#Set_User)
+
+# [Home](#Home)
+
+## [Imagelist](##imagelist)
+
+## [Upload](##Upload)
+
+## [Search User](##Search_User)
+
+## [Follow user](##Follow)
+
+# [Image](#Image)
+
+## [Comment](#Comment)
+
+## [Like](##Like)
+
+## [Dislike](##Dislike)
+
+## [Delete](##Delete)
 
 
 
-
-
-
-
-
-
-
-[[Signup|Front end Documentation]]
+#Signup
 Input Field:  email, password
 
 email: required, min length 70 ,'@gmail.com' required
