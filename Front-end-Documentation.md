@@ -1,4 +1,4 @@
-[[Signup]]
+[[Signup|Front end Documentation]]
 
 
 
