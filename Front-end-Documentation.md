@@ -1,4 +1,15 @@
-# Signup
+[[Signup]]
+
+
+
+
+
+
+
+
+
+
+[[Signup|Front end Documentation]]
 Input Field:  email, password
 
 email: required, min length 70 ,'@gmail.com' required
