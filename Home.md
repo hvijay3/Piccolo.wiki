@@ -2,8 +2,11 @@
 
 The project uses Angular 4 and material design for front end and firebase for backend.
 
+To load compodoc documentation run compodoc -s src/tsconfig.json on terminal.
 
-This project is a basic clone ofInstagram with features like 
+This wiki provides front end ,back end and testing documentation with explanation.
+
+This project is a basic clone of Instagram with features like 
 
 ### Signing up new user 
 
