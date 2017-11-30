@@ -11,6 +11,7 @@ If input not according to requirements then buttons will be in disabled mode.
 If there is already an existing account. It will display an error : "Account already exist. Please create a new one"
 
 If sign up is successful, the input data will be stored in firebase backed( NOSQL Database) and the page will be redirected to Login component.
+https://github.com/hvijay3/Piccolo/blob/master/documentation/signup.gif
 
 ## Login
 
