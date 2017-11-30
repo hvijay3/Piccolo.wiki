@@ -55,10 +55,12 @@ A user can comment on the image . A list of comments is retrieved which displays
 ![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/comment.gif)
 
 ### Like
-There is a heart icon on the image which you can click to like an image.
+Users can like their own images or images of users they follow. An animated heart icon is provided as a like button.
+Red heart indicates user has liked an image. Number of likes is displayed alongside the like icon indicating the
+current count of likes. This count is updated dynamically as soon as the user likes or dislikes an image.
 
-### Dislike 
-A user can also dislike an image by clicking on this button.
+![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/like.gif)
+
 
 ### Delete
 
