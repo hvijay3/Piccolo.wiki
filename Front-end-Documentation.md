@@ -38,6 +38,8 @@ Logout option to log out of application
 
 A user can upload an image through this link. It shows the upload progress . Once upload is successsfull. He get's redirected to image list.
 
+![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/upload.gif)
+
 ###   Search User
 
 Input Field: friend's username If friend's username searched is in the database, the page will show the user's home page. But before you can see his database you need to follow him.
@@ -66,5 +68,4 @@ current count of likes. This count is updated dynamically as soon as the user li
 ### Delete
 
 Clicking on button will delete the image from database.
-
 
