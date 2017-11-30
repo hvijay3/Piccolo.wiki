@@ -53,9 +53,79 @@ Authentication Guard prevents a logged in user to redirect to another url.
 
 Image service helps in retrieval of images. Providing logged in user name. 
 
+Methods in this service:
+
+### getComments : retrieve comments from firebase.
+
+  getComments(key: string): Observable<Comment[]> {
+    return this.dbService.list('comments/' + key);
+  }
+
+### getFollowees : retrieve followers from backend. 
+
+`  getFollowees(): Observable<FollowList[]> {`
+    `return this.dbService.list('followList/' + this.userId + '/');`
+  `}`
+
+### getImage : get image from firebase.
+
+`  getImage(key: string) {`
+    `return firebase.database().ref('uploads/' + this.currentUser + '/' + key).once('value')`
+      `.then((snap) => snap.val());`
+  `}`
+
+### getImages : get list of images from firebase.
+
+`  getImages(key: String): Observable<ImageDetails[]> {`
+    `this.currentUser = key;`
+    `console.log ('Inside getImages ');`
+    `return this.dbService.list('uploads/' + key + '/');        // here while retrieving we can also send userid with uploads`
+  `}`
+
+### getIsUserMapped : get userid from from username.
+
+`  getIsUserMapped() {`
+    `return this.isUserMapped;`
+  `}`
+
+### getLoggedInUserName : get the current logged in user name.
+
+`  setLoggedInUserName(userName: string) {`
+    `this.loggedInUserName = userName;`
+    `console.log(this.loggedInUserName);`
+  `}`
+
+### getSearchUserName : get the user name searched
+
+`  setSearchUserName(userName: string) {`
+    `this.searchUserName = userName;`
+    `console.log(this.searchUserName);`
+  `}`
+
+### getUserId : get the user id from user name
+
+`getUserId(): String {`
+    `return this.userId;`
+  `}`
+
+### getUsers : get a list of all user name from firebase
+
+`  getUsers(): Observable<UserList[]> {`
+    `return this.dbService.list('userList/');`
+  `}`
+
+
+### setLoggedInUserName : set user name
+
+`  setLoggedInUserName(userName: string) {`
+    `this.loggedInUserName = userName;`
+    `console.log(this.loggedInUserName);`
+  `}`
+
+
+
 ## UploadService
 
 Upload Service provides all write operations to database . This involve uploading an image, writing a comment , deleting an image , liking an image.
 
-Methods in this service 
 
