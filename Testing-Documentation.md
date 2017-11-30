@@ -8,7 +8,7 @@ Test commands: `ng e2e`
 Test with code coverage: `ng test --code-coverage`
 
 Here is an example of using Karma programmatically:
-`import { async, ComponentFixture, TestBed } from '@angular/core/testing';
+import { async, ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { LoginComponent } from './login.component';
 import { AuthenticationService} from '../services/authentication.service';
@@ -105,6 +105,6 @@ fdescribe('LoginComponent', () => {
           });
         }));
       });
-});`
+});
 
 ![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/e2eTest.gif)
