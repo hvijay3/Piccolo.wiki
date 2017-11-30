@@ -124,8 +124,5 @@ Methods in this service:
 
 
 
-## UploadService
-
-Upload Service provides all write operations to database . This involve uploading an image, writing a comment , deleting an image , liking an image.
 
 
