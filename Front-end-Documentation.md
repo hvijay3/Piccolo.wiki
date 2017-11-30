@@ -70,3 +70,5 @@ current count of likes. This count is updated dynamically as soon as the user li
 ### Delete
 
 Clicking on button will delete the image from database.
+
+![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/delete.gif)
