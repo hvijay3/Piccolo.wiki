@@ -48,6 +48,8 @@ Input Field: friend's username If friend's username searched is in the database,
 
 When search completed, there will be a user information dashboard on the left of the browser window. And there will be a follow button if you have not followed this person. You can click this button to follow this person.
 
+![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/follow.gif)
+
 ##  Image
 Input Field: Image list contain a list of images. If a user clicks on a particular image . He will be redirected to a image component. He can then :
 
