@@ -50,7 +50,7 @@ Input Field: Image list contain a list of images. If a user clicks on a particul
 
 
 ###  Comment
-A user can comment on the image . A list of comments is retrieved which displays.all comments given on the image with author name and date of comment. 
+A user can comment on the image . A list of comments is retrieved which displays.all comments given on the image with author name and date of comment. Whenever a user posts a new comment, the comments list is updated dynamically and user can see the latest comment without reloading the page.
 
 ![Alt Text](https://github.com/hvijay3/Piccolo/blob/master/documentation/comment.gif)
 
